@@ -1,0 +1,41 @@
+# Source files
+src/
+*.ts
+!dist/**/*.d.ts
+
+# Development files
+example.ts
+tsconfig.json
+.gitignore
+
+# Documentation
+README.md
+
+# Development dependencies
+node_modules/
+.npm
+
+# Build artifacts
+*.tsbuildinfo
+
+# IDE files
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+logs/
+
+# Test files
+test/
+tests/
+*.test.ts
+*.spec.ts
+
+# Coverage
+coverage/
+.nyc_output
